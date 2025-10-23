@@ -61,7 +61,7 @@ In /backend/.env:
 ```bash
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
-ADMIN_INVITE_TOKEN=4588944
+ADMIN_INVITE_TOKEN=your_invite_token
 PORT=8000
 ```
 
